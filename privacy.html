@@ -6,7 +6,7 @@
   <title>Privacy notice | Build Tracker Solutions</title>
   <meta name="description" content="How Build Tracker Solutions collects and uses personal information on build-tracker.co.uk: what we keep, why, for how long, and your rights.">
   <link rel="canonical" href="https://build-tracker.co.uk/privacy.html">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261204">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     .legal { max-width:760px; margin:0 auto; line-height:1.65; }
@@ -48,39 +48,45 @@
   </button>
 
   <div class="nav-right" id="mainNav">
-    <a href="index.html">Home</a>
-    <a href="index.html#features">Features</a>
+    <div class="mega">
+      <button type="button" class="mega-btn" aria-haspopup="true" aria-expanded="false" aria-controls="megaPanel">Software &#9662;</button>
+      <div class="mega-panel" id="megaPanel">
+        <details class="mega-group" open>
+          <summary>Workshop and jobs</summary>
+          <a href="https://bms-system.onrender.com" target="_blank" rel="noopener"><strong>Workshop Tracker</strong><small>All-in-one jobs, scheduling and records</small></a>
+          <a href="build-tracker/index.html"><strong>Build Tracker</strong><small>Car builds and restorations, stage by stage</small></a>
+          <a href="body-shop-pro/index.html"><strong>Body Shop Pro</strong><small>Repairs, estimates, parts and job records</small></a>
+          <a href="job-card-workshop-log-system/index.html"><strong>Job Card &amp; Workshop Log</strong><small>Time, materials and costs for every job</small></a>
+          <a href="workshop-scheduler-diary/index.html"><strong>Workshop Scheduler &amp; Diary</strong><small>Bays, technicians and the whole calendar</small></a>
+          <a href="electronics-repair/index.html"><strong>Electronics Repair</strong><small>Faults, parts and repair history</small></a>
+        </details>
+        <details class="mega-group" open>
+          <summary>Stock and buying</summary>
+          <a href="stock-control/index.html"><strong>Stock Control</strong><small>Inventory, reorder levels and suppliers</small></a>
+          <a href="supplier-purchase-order-system/index.html"><strong>Supplier &amp; Purchase Orders</strong><small>Suppliers, orders and deliveries</small></a>
+          <a href="quoting-tool/quotebuilder.html"><strong>Quote Builder</strong><small>Quotes sent by link, turned into jobs</small></a>
+        </details>
+        <details class="mega-group" open>
+          <summary>Staff and admin</summary>
+          <a href="https://rota-trial.build-tracker.co.uk/#/login" target="_blank" rel="noopener"><strong>Build Tracker Rota</strong><small>Staff rotas on their phones &middot; early access</small></a>
+          <a href="https://buildos-saas.vercel.app" target="_blank" rel="noopener"><strong>BuildOS</strong><small>Payroll, invoicing, expenses and HR</small></a>
+          <a href="courtesy-car-manager/index.html"><strong>Courtesy Car Manager</strong><small>Loan cars, hand-overs and returns</small></a>
+        </details>
+        <details class="mega-group" open>
+          <summary>Storage and phone apps</summary>
+          <a href="https://build-tracker-cloud.onrender.com" target="_blank" rel="noopener"><strong>Build Tracker Cloud</strong><small>Plans, photos and job records, safely stored</small></a>
+          <a href="courtesy-car-manager/?install"><strong>Courtesy Car Manager app</strong><small>Put it on your phone's home screen</small></a>
+          <a href="voice-notes/"><strong>Voice Notes</strong><small>Speak, and your words are typed up</small></a>
+          <a class="mega-all" href="index.html#get-the-app">How to install our apps &rarr;</a>
+        </details>
+      </div>
+    </div>
     <a href="index.html#pricing">Pricing</a>
-    <a href="videos.html">Videos</a>
-    <a href="index.html#about">About</a>
+    <a href="index.html#guides">Guides</a>
     <a href="index.html#contact">Contact</a>
-    <div class="dropdown">
-      <button type="button" class="dropbtn" aria-haspopup="true">Open Software ▾</button>
-      <div class="dropdown-content">
-        <a href="build-tracker/index.html">Build Tracker</a>
-        <a href="body-shop-pro/index.html">Body Shop Pro</a>
-        <a href="workshop-scheduler-diary/index.html">Workshop Scheduler &amp; Diary</a>
-        <a href="electronics-repair/index.html">Electronics Repair</a>
-        <a href="stock-control/index.html">Stock Control</a>
-        <a href="supplier-purchase-order-system/index.html">Supplier &amp; Purchase Order System</a>
-        <a href="job-card-workshop-log-system/index.html">Job Card &amp; Workshop Log System</a>
-        <a href="quoting-tool/quotebuilder.html">Quote Builder</a>
-        <a href="courtesy-car-manager/index.html">Courtesy Car Manager</a>
-        <a href="https://bms-system.onrender.com" target="_blank" rel="noopener">Workshop Tracker</a>
-        <a href="https://buildos-saas.vercel.app" target="_blank" rel="noopener">BuildOS (Payroll, Invoicing &amp; HR)</a>
-        <a href="https://build-tracker-cloud.onrender.com" target="_blank" rel="noopener">Cloud Storage</a>
-      </div>
-    </div>
-    <div class="dropdown apps-dd">
-      <button type="button" class="dropbtn"><svg class="icon icon-sm" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18" x2="13" y2="18"/></svg>Apps ▾</button>
-      <div class="dropdown-content">
-        <a class="app-dd-item" href="courtesy-car-manager/?install"><img src="courtesy-car-manager/icons/icon-192.png" alt="" width="34" height="34"><span><strong>Courtesy Car Manager</strong><small>Download to your phone or computer</small></span></a>
-        <a class="app-dd-item" href="voice-notes/"><img src="voice-notes/icon-192.png" alt="" width="34" height="34"><span><strong>Voice Notes</strong><small>Speak, and your words are typed for you</small></span></a>
-        <a class="app-dd-foot" href="index.html#get-the-app">How to install our apps →</a>
-      </div>
-    </div>
+    <a class="mkt-btn mkt-btn-signin" href="index.html#signin">Sign in</a>
   </div>
-  </nav>
+</nav>
 <div class="header-divider"></div>
 
 <section class="hero">
@@ -207,6 +213,7 @@
       <a href="index.html#guides">Guides</a>
       <a href="videos.html">Videos</a>
       <a href="index.html#contact">Contact</a>
+      <a href="index.html#about">About</a>
       <a href="privacy.html">Privacy</a>
     </div>
     <div class="footer-links">
@@ -229,6 +236,19 @@
     toggle.setAttribute('aria-expanded', open);
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   });
+  const mega = document.querySelector('.mega');
+  const megaBtn = mega.querySelector('.mega-btn');
+  megaBtn.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = mega.classList.toggle('open');
+    megaBtn.setAttribute('aria-expanded', open);
+  });
+  // Wide screens show all four groups at once; phones open one group at a time.
+  const wide = window.matchMedia('(min-width: 1041px)');
+  const setGroups = () => document.querySelectorAll('.mega-group').forEach(d => { d.open = wide.matches; });
+  setGroups();
+  wide.addEventListener('change', setGroups);
+  document.addEventListener('click', e => { if (!mega.contains(e.target)) mega.classList.remove('open'); });
   document.querySelectorAll('.dropdown').forEach(dd => {
     dd.querySelector('.dropbtn').addEventListener('click', e => { e.stopPropagation(); dd.classList.toggle('open'); });
   });
