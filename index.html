@@ -847,7 +847,7 @@
     </div>
   </div>
   <div style="text-align:center; margin-top:2rem;">
-    <button class="mkt-btn mkt-btn-green" onclick="openSelection()">Subscribe / Pay £32/month</button>
+    <button class="mkt-btn mkt-btn-green" onclick="openSelection('pay')">Subscribe / Pay £32/month</button>
     <button class="mkt-btn mkt-btn-manage" onclick="openCancelModal()">Cancel Subscription</button>
     <p class="payment-note">(approx. $43 USD/month — billed in GBP)</p>
   </div>
@@ -863,7 +863,7 @@
     <h2>⚠️ Trial Ended</h2>
     <p style="margin:.8rem 0;">Your 30 day free trial has finished.<br>Subscribe for <strong style="color:var(--text)">£32.00 / month</strong> to keep using your dashboard and tools.</p>
     <p style="font-size:.85rem;color:var(--text3);margin-bottom:1rem;">(approx. $43 USD)</p>
-    <button class="mkt-btn mkt-btn-green" style="width:100%;" onclick="openSelection()">Subscribe / Pay £32/month</button>
+    <button class="mkt-btn mkt-btn-green" style="width:100%;" onclick="openSelection('pay')">Subscribe / Pay £32/month</button>
     <button class="mkt-btn mkt-btn-signin" style="width:100%;margin-top:.5rem;" onclick="logout()">Logout</button>
   </div>
 </section>
@@ -956,12 +956,28 @@ function showHome() { hideAllSections(); document.querySelectorAll('.hero, .sect
 // Popups
 function openModal(id) { document.getElementById(id).style.display = 'flex'; }
 function closeModal(id) { document.getElementById(id).style.display = 'none'; }
-function openSelection() { openModal('selectionModal'); }
+// The software chooser is used two ways. From the "Start Trial" buttons (the default) a choice opens that tool's own page, where its
+// free trial starts. From the "Subscribe / Pay" buttons (openSelection('pay')) a choice goes to payment.
+const TOOL_PAGES = {
+  'Build Tracker': 'build-tracker/index.html',
+  'Body Shop Pro': 'body-shop-pro/index.html',
+  'Workshop Scheduler & Diary': 'workshop-scheduler-diary/index.html',
+  'Electronics Repair': 'electronics-repair/index.html',
+  'Stock Control': 'stock-control/index.html',
+  'Purchase Order System': 'supplier-purchase-order-system/index.html',
+  'Job Card & Workshop Log': 'job-card-workshop-log-system/index.html',
+  'Quote Builder': 'quoting-tool/quotebuilder.html',
+  'Workshop Tracker': 'https://bms-system.onrender.com'
+};
+let selectionMode = 'trial';
+function openSelection(mode) { selectionMode = mode === 'pay' ? 'pay' : 'trial'; openModal('selectionModal'); }
 function closeSelection() { closeModal('selectionModal'); }
 function selectSoftware(name) {
   closeSelection();
+  const page = TOOL_PAGES[name];
+  if (selectionMode !== 'pay') { location.href = page || '#features'; return; }
   // Stock Control is £99 and is started on its own page (free trial and Subscribe are there). The shared Payment Link used by startPayment() is the £32 one, so it must never be used for Stock Control.
-  if (name === 'Stock Control') { location.href = 'stock-control/index.html'; return; }
+  if (name === 'Stock Control') { location.href = page; return; }
   alert(`You selected: ${name}\nYou will be taken to payment for £32.00 per month.`);
   startPayment(name);
 }
