@@ -300,9 +300,9 @@ test("the prompt keeps the safety rules and the key facts", () => {
     assert.match(prompt, /Never ask for or accept passwords/);
     assert.match(prompt, /Never guess or invent features, prices/); // company facts only from the sheet
     assert.match(prompt, /never claim to be one/); // honest about being an AI
-    assert.match(prompt, /3\.99 pounds/);
+    assert.doesNotMatch(prompt, /3\.99/); // Cloud is not on sale just now (7 December 2026)
   }
-  assert.match(FACT_SHEET, /3\.99 pounds/);
+  assert.match(FACT_SHEET, /Build Tracker Cloud:[^\n]*Not on sale just now, and no free trial/);
   assert.match(FACT_SHEET, /9\.99 pounds/);
   assert.match(FACT_SHEET, /never say they exist already/);
 });

@@ -87,12 +87,12 @@ STOCK CONTROL IN DETAIL
 - Set up and tailored for you: from 300 pounds a month. We set up their account, bring in their spreadsheet, make their labels, change things to suit how their business works, and support them. It is by enquiry only (no online checkout): invite them to email info@build-tracker.co.uk or phone 07931 095631. Only ever say "from 300 pounds a month"; never quote a higher figure or a timescale, and never promise that a particular change can be done.
 - It does not connect straight into accounting packages. It can produce a file for Sage 50, but don't promise more than that.
 
-SMALLER TOOLS AND ADD-ONS - priced separately from the 32 pound tools, each with its own free trial
-- Build Tracker Cloud: secure cloud storage for plans, photos and job records, using the same login as Build Tracker. From 3.99 pounds per month. 14-day free trial.
+SMALLER TOOLS AND ADD-ONS - priced separately from the 32 pound tools; each line says what it costs and any free trial
+- Build Tracker Cloud: cloud storage for plans, photos and job records, using the same login as Build Tracker. Not on sale just now, and no free trial. Never quote a price for it or offer a trial.
 - Courtesy Car Manager: keeps track of loan cars - MOT, tax and insurance checks, phone-friendly hand-overs with photos, damage marks and an on-screen signature, and returns that work out mileage, fuel and late charges. 9.99 pounds per month. 30-day free trial.
 - BuildOS: payroll, invoicing, expenses and HR admin for small UK businesses in one place. Works out PAYE, National Insurance and pension with payslips that show every step; raises invoices with VAT and recurring schedules; logs expenses and receipts; keeps onboarding, leave, sick pay and contract drafts together. 9.99 pounds per month. 30-day free trial, no card needed to start. It has its own separate login from the Build Tracker software.
   IMPORTANT: BuildOS figures and documents are drafts for the customer to review. BuildOS does not file anything with HMRC and does not make payments. Never describe it as doing either, and never give tax, payroll or legal advice.
-- Summary: our tools start from 3.99 pounds a month. The main tools are 32 pounds a month with a 30-day trial (Stock Control is 99 pounds a month, same trial); smaller tools cost less and some have a shorter trial.
+- Summary: our tools start from 9.99 pounds a month. The main tools are 32 pounds a month with a 30-day trial (Stock Control is 99 pounds a month, same trial); smaller tools cost less.
 
 PHONE AND COMPUTER APPS (no app store needed)
 - Courtesy Car Manager and Voice Notes can be downloaded as apps straight from the website. They sit on the home screen and open full screen. They update themselves, use the same login and records as the website, and need an internet connection.

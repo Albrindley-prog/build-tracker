@@ -42,7 +42,7 @@ test('no sentence still says all the main tools are £32', () => {
   assert.doesNotMatch(html, /Our main tools are £32 a month with a 30‑day free trial;/);
   assert.doesNotMatch(html, /Choose the tools you need — £32\/month each<\/li>/);
   assert.doesNotMatch(html, /Pay only £32\/month per tool <span[^>]*>\(approx\. \$43 USD\)<\/span> if you want to continue\./);
-  assert.match(lineWith('"description": "Tools from £3.99 per month.'), /Stock Control £99/);
+  assert.match(lineWith('"description": "Tools from £9.99 per month.'), /Stock Control £99/);
   assert.match(lineWith('Choose the tools you need'), /Stock Control is £99\/month/);
   assert.match(lineWith('Pay only £32/month per tool'), /Stock Control is £99\/month/);
   assert.match(lineWith('After that, £32 per month'), /Stock Control is £99/);
