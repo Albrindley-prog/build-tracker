@@ -479,7 +479,7 @@
       <button class="btn btn-primary btn-full" style="margin-top:8px" onclick="doSignup()">Create account</button>
     </div>
 
-    <div class="auth-footer">Your data is stored securely via Supabase</div>
+    <div class="auth-footer">Your data is stored via Supabase</div>
   </div>
 </div>
 
@@ -969,7 +969,7 @@ function hidePaymentLock() {
 // 'create-checkout-session' Edge Function (shared with your other apps).
 async function startSubscription() {
   const msgEl = document.getElementById('payment-msg');
-  if (msgEl) msgEl.textContent = 'Redirecting to secure checkout…';
+  if (msgEl) msgEl.textContent = 'Redirecting to checkout…';
   try {
     const { data: { session } } = await supabaseClient.auth.getSession();
     const res = await fetch(`${SUPABASE_URL}/functions/v1/create-checkout-session`, {

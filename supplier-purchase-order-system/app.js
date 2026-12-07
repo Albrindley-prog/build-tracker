@@ -222,7 +222,7 @@
   // Checkout session and we simply go to it.
   async function startSubscription() {
     const msg = $('billing-msg');
-    msg.textContent = 'Redirecting to secure checkout…';
+    msg.textContent = 'Redirecting to checkout…';
     try {
       const { data: { session } } = await db.auth.getSession();
       const res = await fetch(SUPABASE_URL + '/functions/v1/create-checkout-session', {

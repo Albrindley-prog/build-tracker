@@ -462,7 +462,7 @@ function hidePaymentLock(){
 // since this app shares that Supabase project).
 async function startSubscription(){
   const msgEl = document.getElementById('payment-msg');
-  if(msgEl) msgEl.textContent = 'Redirecting to secure checkout…';
+  if(msgEl) msgEl.textContent = 'Redirecting to checkout…';
   try{
     const { data: { session } } = await sb.auth.getSession();
     const res = await fetch(`${SB_URL}/functions/v1/create-checkout-session`, {

@@ -1144,7 +1144,7 @@ async function startSubscription() {
     msg.textContent = 'Online payment for Courtesy Car Manager is being switched on — please email info@build-tracker.co.uk and we\'ll get you set up.';
     return;
   }
-  msg.style.color = 'var(--text2)'; msg.textContent = 'Opening secure checkout…';
+  msg.style.color = 'var(--text2)'; msg.textContent = 'Opening checkout…';
   try {
     const { data: { session } } = await sb.auth.getSession();
     if (!session?.access_token) throw new Error('Not signed in');

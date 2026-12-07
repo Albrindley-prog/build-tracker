@@ -136,7 +136,7 @@ const SUBSCRIPTIONS_TABLE = 'bt_subscriptions';`, 'billing config');
 // details directly in the browser.
 async function startSubscription() {
     const msgEl = document.getElementById('paymentMsg');
-    if(msgEl) msgEl.textContent = 'Redirecting to secure checkout…';
+    if(msgEl) msgEl.textContent = 'Redirecting to checkout…';
     try {
         const { data: { session } } = await sbClient.auth.getSession();
         const res = await fetch(\`\${SB_URL}/functions/v1/create-checkout-session\`, {
